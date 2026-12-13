@@ -91,11 +91,7 @@ The three locations gave me a way to check all three branches of the safety rule
 - **App Service quota.** Canada Central reported an F1 quota of zero for my deployment. I tried Canada East and checked the plan details to confirm it was on the Free tier.
 - **ZIP deployment.** The first upload failed with an HTTP 400. The detailed Oryx log showed that npm had installed the dependencies, but the file copy failed on paths like `public\app.js`. I rebuilt the ZIP with forward-slash paths and confirmed that the deployed dashboard loaded fresh data and both charts. I learned to check the detailed build log before changing the app code or runtime.
 
-## Video demonstration
-
-[**Demo video**](https://youtu.be/cVxnIhpjXJ8)
-
-## AI tools used
+## AI Tools
 
 - **Tool** · ChatGPT
 - **Purpose** · Code and documentation drafting, deployment troubleshooting, and architecture diagram creation.
