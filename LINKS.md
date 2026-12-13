@@ -14,5 +14,4 @@
 
 ## Demo
 
-- [Live Azure dashboard](https://rideau-canal-dashboard-aryan.azurewebsites.net/)
-- **Video demo** · Link pending. Replace this line with the unlisted YouTube link before submission.
+[Video demo](https://youtu.be/cVxnIhpjXJ8)
