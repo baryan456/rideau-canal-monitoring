@@ -19,7 +19,7 @@ Ice conditions can vary along the Rideau Canal, so I wanted the dashboard to sho
 | [Sensor simulation](https://github.com/baryan456/rideau-canal-sensor-simulation) | Python simulator and setup instructions |
 | [Web dashboard](https://github.com/baryan456/rideau-canal-dashboard) | Express API, browser dashboard, and deployment instructions |
 
-[Open the live dashboard on Azure App Service](https://rideau-canal-dashboard-aryan.azurewebsites.net/) · [Repository and video links](LINKS.md)
+ [Repository and video links](LINKS.md)
 
 ## System architecture
 
