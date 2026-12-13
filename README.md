@@ -4,6 +4,9 @@
 * **Student ID 041293006** 
 *  **CST8916, Fall 2026**
 
+## Video demonstration
+[**Demo video**](https://youtu.be/cVxnIhpjXJ8)
+
 ## Scenario overview
 
 Ice conditions can vary along the Rideau Canal, so I wanted the dashboard to show each location on its own. I built a monitoring prototype for the National Capital Commission scenario that follows Dow’s Lake, Fifth Avenue, and the National Arts Centre (NAC). My goal was to see whether I could send readings continuously, turn them into summaries the dashboard could display, and keep a copy for later analysis. The sensor readings and safety labels come from a simulation.
@@ -90,14 +93,13 @@ The three locations gave me a way to check all three branches of the safety rule
 
 ## Video demonstration
 
-<!-- Replace this line with the unlisted YouTube link before submission. -->
-**Demo video** · Unlisted YouTube link pending.
+[**Demo video**](https://youtu.be/cVxnIhpjXJ8)
 
 ## AI tools used
 
 - **Tool** · ChatGPT
 - **Purpose** · Code and documentation drafting, deployment troubleshooting, and architecture diagram creation.
-- **Extent** · I used ChatGPT to draft the simulator, SQL query, dashboard code, README, and architecture diagram. It also helped me interpret Azure errors. I ran the commands, configured the Azure services, tested the outputs and dashboard, and took the screenshots.
+- **Extent** · I used ChatGPT to draft the simulator, dashboard code, and architecture diagram creation. It also helped me interpret Azure errors. 
 
 ## References
 
